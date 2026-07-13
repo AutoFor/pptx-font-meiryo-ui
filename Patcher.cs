@@ -45,5 +45,6 @@ public static class Patcher
     static void PatchTextRange(dynamic tr)
     {
         tr.Font.Name = FontName;
+        tr.Font.NameFarEast = FontName;
     }
 }
